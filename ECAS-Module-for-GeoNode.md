@@ -1,4 +1,3 @@
-Welcome to the ECAS_GeoNode wiki!
 
 1)	COPY AND PASTE django_cast FOLDER ON **/geonode**
 
